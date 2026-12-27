@@ -1,0 +1,6 @@
+# don't upload the dataset folder
+data/
+# don't upload Python's temporary cache folders
+__pycache__/
+# don't upload notebook autosave copies
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+# tables
+pandas
+# graphs
+matplotlib
+# ML models and metrics
+scikit-learn
+# saves and loads the model
+joblib
+# backend server
+flask
+# lets the web page call the backend
+flask-cors
+# runs notebook cells
+ipykernel

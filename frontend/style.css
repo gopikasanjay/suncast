@@ -1,0 +1,6 @@
+/* font, narrow width, centred page with inner space */
+body { font-family: sans-serif; max-width: 400px; margin: auto; padding: 20px; }
+/* each box and button on its own full-width line */
+input, button { display: block; width: 100%; margin: 10px 0; padding: 10px; }
+/* orange button, no border, hand cursor */
+button { background: orange; border: none; cursor: pointer; }
